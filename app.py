@@ -18,7 +18,7 @@ st.write("Linear Regression Machine Learning Application")
 BASE_DIR = Path(__file__).resolve().parent
 
 MODEL_PATH = (
-    BASE_DIR / "artifacts" / "parkinsons_linear_model.joblib"
+    BASE_DIR  / "parkinsons_linear_model.joblib"
 )
 
 if not MODEL_PATH.exists():
